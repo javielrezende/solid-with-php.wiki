@@ -13,3 +13,6 @@ Uma classe deve ser responsável por apenas uma coisa. Deve ser alterada apenas 
 
 # Open Closed Principle
 Entidade de software devem estar abertas para expansão mas fechadas para modificações.
+
+# Liskov Substitution Principle
+A qualquer momento, deve poder ser substituida uma classe base por uma derivada sua, sem que nada seja quebrado. Se a classe B extende da A o tipo, a implementação, o retorno, devem ser respeitados. O tipo já é verificado pelas idea's. Porém a implementação deve ser analisada no codigo, ou seja, se um método retorna uma url válida, por mais que seja apenas uma string, o método que sobreescreve deve respeitar o princípio, retornar também uma url válida, e não apenas uma string.
