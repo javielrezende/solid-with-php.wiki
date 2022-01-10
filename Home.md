@@ -10,3 +10,6 @@ Utilizar mais interfaces e sem fazer que classes dependam de outras classes conc
 # Single Responsibility Principle
 Só porque tu pode não significa que tu deva fazer!
 Uma classe deve ser responsável por apenas uma coisa. Deve ser alterada apenas quando essa sua única responsabilidade precisar ser alterada.
+
+# Open Closed Principle
+Entidade de software devem estar abertas para expansão mas fechadas para modificações.
