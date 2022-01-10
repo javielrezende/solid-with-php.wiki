@@ -16,3 +16,11 @@ Entidade de software devem estar abertas para expansão mas fechadas para modifi
 
 # Liskov Substitution Principle
 A qualquer momento, deve poder ser substituida uma classe base por uma derivada sua, sem que nada seja quebrado. Se a classe B extende da A o tipo, a implementação, o retorno, devem ser respeitados. O tipo já é verificado pelas idea's. Porém a implementação deve ser analisada no codigo, ou seja, se um método retorna uma url válida, por mais que seja apenas uma string, o método que sobreescreve deve respeitar o princípio, retornar também uma url válida, e não apenas uma string.
+
+# Dependency Inversion Principle
+Abstrações não devem depender de implementações. Implementações devem depender de abstrações.
+Classes concretas DEVEM depender de classes ABSTRATAS e INTERFACES. Mas não o inverso.
+
+# Interface Segregation Principle
+Uma classe não deve ser obrigada a implementar métodos que não utilizará.
+Uma classe deve implementar uma interface e utilizar todos os seus métodos. Caso algum método não seja necessário a sua implementação, deverá ser colocada em outra interface.
